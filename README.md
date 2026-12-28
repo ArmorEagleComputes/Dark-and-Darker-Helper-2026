@@ -3,6 +3,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=1000&color=8B0000&center=true&vCenter=true&width=1100&height=130&lines=DARK+AND+DARKER+HACK+2026;ESP+%7C+AIMBOT+%7C+GOD+MODE;EXTRACT+OR+DIE" alt="Dark and Darker Hack 2026" />
 
 <br/>
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c96b3c36-15ef-44a3-b775-a910b19f4f15" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ff12ad20-13ac-4a08-acad-2d2b6f458fd6" />
 
 <img src="https://img.shields.io/badge/Status-UNDETECTED-8B0000?style=for-the-badge&labelColor=0D0D0D" />
 <img src="https://img.shields.io/badge/Version-v2.0--2026-0D0D0D?style=for-the-badge&labelColor=8B0000" />
